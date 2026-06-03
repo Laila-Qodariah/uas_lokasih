@@ -21,21 +21,12 @@ $_SESSION['captcha_user'] = $captcha;
 
 <body class="bg-[#C1E5FB] min-h-screen flex flex-col">
 
-    <nav class="bg-[#042C8F] w-full py-4 shadow-md sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-            <a href="index.php" class="flex items-center gap-2">
-                <span class="text-2xl font-black text-white">♻ Lokasih</span>
-            </a>
-
+    <!--NAVBAR-->
+    <nav class="bg-[#042C8F] w-full py-4 shadow-md sticky top-0 z-50 px-10 py-4 flex justify-between items-center bg-smalt shadow-lg"></div>
+        <h1 class="text-3xl font-black text-white">♻ Lokasih</h1>
             <div class="flex gap-3">
-                <a href="index.php" 
-                   class="bg-white text-[#042C8F] font-bold px-6 py-2 rounded-lg hover:bg-gray-100 transition">
-                   Kembali
-                </a>
-                <a href="login.php" 
-                   class="bg-white/20 text-white font-bold px-6 py-2 rounded-lg hover:bg-white/30 transition border border-white/20">
-                   Login Admin
-                </a>
+                <a href="index.php" class="bg-white hover:bg-[#BBE11A] duration-300 text-smalt px-6 py-2 rounded-xl font-bold shadow-xl">Kembali</a>
+                <a href="login.php" class="bg-white hover:bg-blue-600 duration-300 text-smalt px-6 py-2 rounded-xl font-bold shadow-xl">Login Admin</a>
             </div>
         </div>
     </nav>

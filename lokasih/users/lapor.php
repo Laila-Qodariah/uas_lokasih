@@ -112,20 +112,19 @@ include '../config/koneksi.php';
 
         </div>
 
-        <button
-            type="submit"
-            name="kirim"
-            class="w-full
-            bg-[#4891E7]
-            hover:bg-[#042C8F]
-            duration-300
-            text-white
-            font-bold
-            py-4
-            rounded-xl"
-        >
-            Kirim Laporan
-        </button>
+        <div class="flex gap-4">
+            <a href="dashboard.php"
+               class="w-1/3 bg-gray-600 hover:bg-gray-700 duration-300 text-white font-bold py-4 rounded-xl text-center block">
+                Kembali
+            </a>
+
+            <button
+                type="submit"
+                name="kirim"
+                class="w-2/3 bg-[#4891E7] hover:bg-[#042C8F] duration-300 text-white font-bold py-4 rounded-xl">
+                Kirim Laporan
+            </button>
+        </div>
 
     </form>
 
@@ -184,6 +183,10 @@ function showError(error) {
 
 if(isset($_POST['kirim'])){
 
+    // 1. SETTING TIMEZONE INDONESIA (WIB)
+    date_default_timezone_set('Asia/Jakarta');
+    $waktu_realtime = date('Y-m-d H:i:s'); // Mengambil tanggal & jam saat ini secara real-time
+
     $nama       = $_POST['nama'];
     $lokasi     = $_POST['lokasi'];
     $latitude   = $_POST['latitude'];
@@ -198,6 +201,7 @@ if(isset($_POST['kirim'])){
         '../assets/uploads/' . $foto
     );
 
+    // 2. GANTI NOW() MENJADI '$waktu_realtime'
     mysqli_query(
         $conn,
         "INSERT INTO laporan
@@ -210,7 +214,7 @@ if(isset($_POST['kirim'])){
             '$foto',
             '$deskripsi',
             'Menunggu',
-            NOW()
+            '$waktu_realtime' 
         )"
     );
 
@@ -221,4 +225,3 @@ if(isset($_POST['kirim'])){
     </script>
     ";
 }
-?>

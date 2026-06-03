@@ -33,10 +33,10 @@ $laporan_terbaru = mysqli_query($conn, "SELECT * FROM laporan
 <body class="bg-[#C1E5FB] min-h-screen pb-10">
 
 <div class="sticky top-0 z-50 px-10 py-4 flex justify-between items-center bg-[#042C8F] shadow-lg">
-    <a href="index.php" class="text-3xl font-black text-white hover:opacity-80">♻ Lokasih</a>
+    <a class="text-3xl font-black text-white hover:opacity-80">♻ Lokasih</a>
     
     <div class="flex gap-3">
-        <a href="../index_login.php" class="bg-[#4891E7] text-white px-5 py-2 rounded-xl font-semibold">Dashboard</a>
+        <a href="index_login.php" class="bg-[#4891E7] text-white px-5 py-2 rounded-xl font-semibold">Dashboard</a>
         <a href="laporan_saya.php" class="bg-[#4891E7] text-white px-5 py-2 rounded-xl">Laporan Saya</a>
         <a href="tracking.php" class="bg-[#86D0FD] text-[#042C8F] px-5 py-2 rounded-xl font-semibold">Tracking</a>
         <a href="logout.php" class="bg-red-500 text-white px-5 py-2 rounded-xl">Logout</a>
@@ -107,7 +107,7 @@ $laporan_terbaru = mysqli_query($conn, "SELECT * FROM laporan
         <?php } else { ?>
             <div class="text-center py-10 border-2 border-dashed border-gray-200 rounded-3xl">
                 <p class="text-gray-500 mb-4">Anda belum memiliki laporan apapun.</p>
-                <a href="../warga/lapor.php" class="inline-block bg-[#BBE11A] text-[#042C8F] px-6 py-2 rounded-xl font-bold hover:scale-105 transition duration-300">
+                <a href="../users/lapor.php" class="inline-block bg-[#BBE11A] text-[#042C8F] px-6 py-2 rounded-xl font-bold hover:scale-105 transition duration-300">
                     Buat Laporan Pertama
                 </a>
             </div>

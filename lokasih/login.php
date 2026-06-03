@@ -3,7 +3,7 @@ session_start();
 
 $captcha = substr(
     str_shuffle(
-        "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        "abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNOPQRSTUVWXYZ"
     ),
     0,
     4
@@ -25,7 +25,7 @@ $_SESSION['captcha'] = $captcha;
         <h1 class="text-3xl font-black text-white">♻ Lokasih</h1>
             <div class="flex gap-3">
                 <a href="index.php" class="bg-white hover:bg-[#BBE11A] duration-300 text-smalt px-6 py-2 rounded-xl font-bold shadow-xl">Kembali</a>
-                <a href="login_user.php" class="bg-havelock hover:bg-blue-600 duration-300 text-white px-6 py-2 rounded-xl font-bold shadow-xl">Login User</a>
+                <a href="login_user.php" class="bg-white hover:bg-blue-600 duration-300 text-smalt px-6 py-2 rounded-xl font-bold shadow-xl">Login User</a>
             </div>
         </div>
     </nav>
